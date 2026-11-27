@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A little birthday wish for Rosh ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="floating-hearts" id="floatingHearts"></div>
+
+<main class="page">
+
+    <div class="top-heart">♡</div>
+
+    <section class="intro" id="intro">
+        <div class="teddy">🧸</div>
+        <p class="eyebrow">A LITTLE BIRTHDAY SURPRISE</p>
+        <div class="small-line"></div>
+        <h1>Under the same sky,</h1>
+        <h2>Happy Birthday, Rosh ✨ & Dear Crush ❤️</h2>
+        <p class="subtitle">A little corner of the universe, made just for you.</p>
+
+        <button class="primary-button" id="openButton" type="button">
+            Open your surprise ♡
+        </button>
+
+        <p class="hint">A little surprise is waiting for you...</p>
+    </section>
+
+    <section class="surprise hidden" id="surprise">
+
+        <p class="eyebrow">TODAY IS YOUR DAY</p>
+        <div class="heart-animation" id="heartAnimation"></div>
+
+        <h2>May your year feel like a beautiful dream.</h2>
+
+        <h3 class="gallery-heading">Four Little Things About You ♡</h3>
+        <p class="photo-hint">Tap each picture to reveal it ✨</p>
+
+        <div class="photo-gallery">
+
+            <div class="photo-item">
+                <h4>Natureholic 🌿</h4>
+                <div class="photo-frame">
+                    <img src="images/photo.1.png" alt="Natureholic">
+                </div>
+            </div>
+
+            <div class="photo-item">
+                <h4>Marathmoli Girl ❤️</h4>
+                <div class="photo-frame">
+                    <img src="images/photo.2.jpg" alt="Marathmoli Girl">
+                </div>
+            </div>
+
+            <div class="photo-item">
+                <h4>Beautiful ✨</h4>
+                <div class="photo-frame">
+                    <img src="images/photo.3.jpg" alt="Beautiful">
+                </div>
+            </div>
+
+            <div class="photo-item">
+                <h4>For My Crush 💗</h4>
+                <div class="photo-frame">
+                    <img src="images/photo.4.png" alt="My Crush">
+                </div>
+            </div>
+
+        </div>
+
+        <p class="message">
+            Rosh, I hope this new chapter brings you peaceful mornings,
+            unexpected happiness, genuine smiles, and countless little
+            reasons to feel grateful. Keep shining in your own way.
+            You deserve all the lovely things life has to offer.
+        </p>
+
+        <div class="wish-card">
+            Make a wish, close your eyes, and let the universe surprise you.
+        </div>
+
+        <!-- CAKE SECTION -->
+        <div class="cake-section" id="cakeSection">
+
+            <h3 class="gallery-heading">A Cake Just for You 🎂</h3>
+
+            <p class="cake-hint">
+                Make a wish and tap the button to cut your cake! 💗
+            </p>
+
+            <div class="cake-container" id="cakeContainer">
+
+                <div class="candle">
+                    <div class="flame" id="flame"></div>
+                </div>
+
+                <div class="cake-top">
+                    <div class="cake-top-left"></div>
+                    <div class="cake-top-right"></div>
+                </div>
+
+                <div class="cake-body">
+                    <div class="cake-left"></div>
+                    <div class="cake-right"></div>
+                </div>
+
+                <div class="cake-knife"></div>
+                <div class="cut-line"></div>
+                <div class="cake-plate"></div>
+
+            </div>
+
+            <button class="primary-button" id="cutCakeButton" type="button">
+                Cut the Cake 🎂
+            </button>
+
+            <p class="cake-message" id="cakeMessage">
+                Happy Birthday, Rosh! 💕
+            </p>
+
+            <div class="cake-confetti" id="cakeConfetti"></div>
+
+        </div>
+
+        <div class="surprise-teddy">🧸💕</div>
+        <p class="closing">With warmest wishes ♡</p>
+
+        <button class="text-button" id="replayButton" type="button">
+            ↺ Replay the surprise
+        </button>
+
+    </section>
+
+    <footer>made with a little thought & lots of stardust</footer>
+
+    <button class="music-button" id="musicButton" type="button">
+        ♫ <span id="musicLabel">Play music</span>
+    </button>
+
+    <audio id="backgroundMusic" loop>
+        <source src="music/soft-romantic.mp3" type="audio/mpeg">
+    </audio>
+
+</main>
+</body>
+</html>
